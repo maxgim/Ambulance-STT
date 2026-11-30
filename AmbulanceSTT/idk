@@ -1,0 +1,7 @@
+usage of training model:
+python prepare_lists.py --speech clean_speech --noise ambulance=noise/ambulance firetruck=noise/firetruck traffic=noise/traffic --weights ambulance=2 --contiguous --out lists
+
+nurse demo voice transcription:
+python evaluate.py "nurse_clips\Voice recordings" --save-clean nurse_clean
+
+nvdia-smi
