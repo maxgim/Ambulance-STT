@@ -11,8 +11,8 @@ CHUNK_DURATION = 3  # seconds
 # Load Whisper model
 model = WhisperModel(
     "small.en",
-    device="cpu",
-    compute_type="int8"
+    device="cuda",
+    compute_type="float16"
 )
 
 print("Model loaded!")
